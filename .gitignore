@@ -1,0 +1,23 @@
+# Build outputs & APKs
+*.apk
+*.aab
+*.so
+*.dex
+build/
+saida/
+__pycache__/
+*.pyc
+
+# Signing keys & local machine files
+*.keystore
+*.jks
+*.bak
+*.log
+*.txt
+
+# Game assets & save data (never commit copyrighted assets)
+assets/
+saveData/
+textures/
+enginesupport/
+.extraido
